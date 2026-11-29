@@ -3,7 +3,7 @@
 
 🎓 Electronics and Communication Engineering Undergraduate
 
-I enjoy exploring the intersection of **electronics, intelligent systems and hardware engineering** — from building embedded systems and FPGA accelerators to experimenting with robotics, TinyML and neuromorphic computing.
+I enjoy exploring the intersection of electronics, intelligent systems and hardware engineering — building across embedded systems, FPGA design, robotics, TinyML and neuromorphic computing.
 
 ---
 
@@ -20,35 +20,29 @@ I enjoy exploring the intersection of **electronics, intelligent systems and har
 
 ### 🛠️ Tech Stack
 
-**Programming Languages**
+**Programming Languages**  
 `C` `Python` `Verilog` `Java`
 
-**Hardware & Platforms**
-`Arduino` `ESP32` `Raspberry Pi` `Zynq SoC` `STM32`
+**Hardware & Platforms**  
+`Arduino` `ESP32` `Raspberry Pi` `Zynq SoC` `STM32` `ESP8266`
 
-**Tools & Frameworks**
-`MATLAB` `OpenCV` `TensorFlow` `Git`
+**Tools & Frameworks**  
+`MATLAB` `OpenCV` `TensorFlow` `Vivado` `Vitis` `Linux` `Git`
 
-**Domains**
-`Embedded Systems` `FPGA` `Computer Vision` `Machine Learning` `IoT` `Digital Design`
-
----
-
-### 🚀 Projects
-
-- **FPGA-Based Quantized Neural Network Accelerator on Zynq SoC**
-- **TRONIX – Edge-Based TinyML Keyword Spotting**
-- **Analog Neuromorphic Computing & Temporal Spike Pattern Selectivity**
-- **Soil & Micro-Climate Monitoring for Precision Agriculture**
-- **Explainable AI-Based Respiratory Disease Diagnosis**
-- **TinyML-Based Non-Intrusive Load Monitoring (NILM)**
-- **Vision-Based AGV Lane Following & Autonomous Navigation**
+**Domains**  
+`Embedded Systems` `FPGA Design` `Computer Vision` `Machine Learning` `IoT` `Digital Design` `Edge Computing`
 
 ---
 
-### 📚 Research & Learning
+### 🚀 Projects & Research
 
-Exploring hardware-centric computing, intelligent embedded systems, edge machine learning and emerging architectures through projects, research and hands-on experimentation.
+- **Design and Implementation of a Quantized Neural Network Accelerator on Zynq SoC**
+- **TRONIX – Edge-Based TinyML Keyword Spotting System**
+- **Temporal Spike Pattern Selectivity in Analog Neuromorphic Systems**
+- **An Embedded Multi-Parameter Soil and Micro-Climate Monitoring Platform with Edge Analytics and Data-Driven Rice Yield Prediction**
+- **Low-Frequency Non-Intrusive Load Monitoring (NILM) for AC Usage Detection**
+- **ESP8266-Based Vehicle-to-Everything (V2X) Communication Prototype**
+- **Vision-Based AGV Lane Following and Start/Stop System**
 
 ---
 
