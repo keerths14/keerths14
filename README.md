@@ -39,11 +39,13 @@ An ESP32-based keyword spotting system integrating audio acquisition, RMS-based 
 
 [GitHub Repository](https://github.com/tronix172-dot/TRONIX_175029_EdgeAwake_ASR)
 
-### 4. Multi-Parameter Soil and Micro-Climate Monitoring with Rice Yield Prediction
+### 4. AgriSense – Multi-Parameter Soil and Micro-Climate Monitoring
 
 An ESP32–Raspberry Pi environmental monitoring platform combining multi-parameter sensing, edge analytics and a machine learning pipeline for district-level rice yield prediction.
 
 **Research:** Accepted at IConSCEPT 2026.
+
+[GitHub Repository](https://github.com/keerths14/AgriSense-MultiParameter-Monitoring)
 
 ### 5. Temporal Spike Pattern Selectivity and STDP-Inspired Learning in a Fully Analog Event-Driven Neuromorphic System
 
@@ -118,4 +120,3 @@ A lightweight TinyML-based AC detection system using low-frequency three-phase s
 
 - [LinkedIn](https://www.linkedin.com/in/keerthana-raveendran-1a9932339/)
 - [GitHub](https://github.com/keerths14)
-
